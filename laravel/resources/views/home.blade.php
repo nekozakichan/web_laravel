@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <title>Document</title>
+    <title>Home</title>
+    <link rel="icon" href="{{ asset('images/raiden2.png') }}" />
     <style>
         section {
             padding: 200px 0;
@@ -16,6 +17,7 @@
     <nav class="navbar navbar-expand-sm bg-secondary navbar-light">
         <div class="container-xxl">
             <a href="#intro" class="navbar-brand">
+                <img src="{{ asset('images/raiden.png') }}" alt="raiden"  width="48px"/>
                 <span class="fw-bold text-dark">
                     ネコちゃん
                 </span>
@@ -28,13 +30,13 @@
             <div class="collapse navbar-collapse justify-content-end align-center" id="main-nav">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link text-dark">Home</a>
+                        <a href="{{ url('/home') }}" class="nav-link text-dark">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a href="" class="nav-link text-dark">About</a>
+                        <a href="{{ url('/about') }}" class="nav-link text-dark">About</a>
                     </li>
                     <li class="nav-item">
-                        <a href="" class="nav-link text-dark">Contact</a>
+                        <a href="{{ url('/contact') }}" class="nav-link text-dark">Contact</a>
                     </li>
                 </ul>
         </div>
